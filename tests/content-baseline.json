@@ -30,7 +30,9 @@
   "ai-ads": 2,
   "fin-nhi-reform": 2,
   "ai-scam-stats": 2,
-  "fin-etf-share-class": 2
+  "fin-etf-share-class": 2,
+  "ai-family-voice": 2,
+  "fin-bond-etf-tax": 2
  },
  "tools": [
   "chatgpt",
